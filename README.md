@@ -72,17 +72,17 @@ Competition redesign of RV University's placement site: a draggable recruiter wa
 ## Live
 
 <!-- live:start -->
-**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **49,359** engagement snapshots of **4,033** YouTube videos across 2,173 collection cycles, 496 still being tracked. Last cycle 8 h ago when this was built.
+**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **49,512** engagement snapshots of **4,054** YouTube videos across 2,174 collection cycles, 484 still being tracked. Last cycle 15 h ago when this was built.
 
 **Latest commits**
 
+- [`nexstep_Landing`](https://github.com/BaconKage/nexstep_Landing) &nbsp;Add NexStep landing page <sub>[02 Dec](https://github.com/BaconKage/nexstep_Landing/commit/b1ed40c032ce827c5e6d8bbcd72510686f03010d)</sub>
 - [`firstdropai0-code/HealthCareSim`](https://github.com/firstdropai0-code/HealthCareSim) &nbsp;Let an English case be played in spoken Hindi <sub>[28 Nov](https://github.com/firstdropai0-code/HealthCareSim/commit/271d1e91d183edb4aab896be7d6643121d080a20)</sub>
 - [`Cars`](https://github.com/BaconKage/Cars) &nbsp;Driving game: five cars, raycast physics, garage, HUD and engine sound <sub>[27 Nov](https://github.com/BaconKage/Cars/commit/255122a54edd8ec901b3590f8cdbad410a7cb5b4)</sub>
 - [`SAAN_New_Look`](https://github.com/BaconKage/SAAN_New_Look) &nbsp;Draw each solution&#x27;s typical system as an architecture diagram <sub>[22 Nov](https://github.com/BaconKage/SAAN_New_Look/commit/ea3516880afeb024d5bc2fbfed7b31c140200385)</sub>
 - [`WhiteCloudRealty`](https://github.com/BaconKage/WhiteCloudRealty) &nbsp;Add photos for the remaining 25 projects <sub>[20 Nov](https://github.com/BaconKage/WhiteCloudRealty/commit/1ef02331cdd5a422493bf42438ab8cb8b7740942)</sub>
-- [`Personal_Portfolio_Professional`](https://github.com/BaconKage/Personal_Portfolio_Professional) &nbsp;Open cards from the click, rewrite copy, add real product screens <sub>[15 Nov](https://github.com/BaconKage/Personal_Portfolio_Professional/commit/e7efb3cbd27597d1c09b6e57c5ca03ed7f44a568)</sub>
 
-<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 01 Dec 2026, 20:59 UTC</sub>
+<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 03 Dec 2026, 02:11 UTC</sub>
 <!-- live:end -->
 
 ## Research
