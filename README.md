@@ -72,17 +72,17 @@ Competition redesign of RV University's placement site: a draggable recruiter wa
 ## Live
 
 <!-- live:start -->
-**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **53,062** engagement snapshots of **4,307** YouTube videos across 2,198 collection cycles, 283 still being tracked. Last cycle 9 h ago when this was built.
+**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **53,162** engagement snapshots of **4,321** YouTube videos across 2,199 collection cycles, 282 still being tracked. Last cycle 15 h ago when this was built.
 
 **Latest commits**
 
+- [`WhiteCloudRealty`](https://github.com/BaconKage/WhiteCloudRealty) &nbsp;Add Sobha ParQ City RERA phases, photo and brochure details; expand Goyal project <sub>[15 Dec](https://github.com/BaconKage/WhiteCloudRealty/commit/3212d55f50a09fca6e53ce5720c372d05c5495ee)</sub>
+- [`CityScape_updated`](https://github.com/BaconKage/CityScape_updated) &nbsp;Add Anandavana Farm Villa by JC Estate as ongoing project <sub>[15 Dec](https://github.com/BaconKage/CityScape_updated/commit/6690728a63926dc1690b7a6a39b617bbda39c5ed)</sub>
 - [`nexstep_Landing`](https://github.com/BaconKage/nexstep_Landing) &nbsp;Add NexStep landing page <sub>[02 Dec](https://github.com/BaconKage/nexstep_Landing/commit/b1ed40c032ce827c5e6d8bbcd72510686f03010d)</sub>
 - [`firstdropai0-code/HealthCareSim`](https://github.com/firstdropai0-code/HealthCareSim) &nbsp;Let an English case be played in spoken Hindi <sub>[28 Nov](https://github.com/firstdropai0-code/HealthCareSim/commit/271d1e91d183edb4aab896be7d6643121d080a20)</sub>
 - [`Cars`](https://github.com/BaconKage/Cars) &nbsp;Driving game: five cars, raycast physics, garage, HUD and engine sound <sub>[27 Nov](https://github.com/BaconKage/Cars/commit/255122a54edd8ec901b3590f8cdbad410a7cb5b4)</sub>
-- [`SAAN_New_Look`](https://github.com/BaconKage/SAAN_New_Look) &nbsp;Draw each solution&#x27;s typical system as an architecture diagram <sub>[22 Nov](https://github.com/BaconKage/SAAN_New_Look/commit/ea3516880afeb024d5bc2fbfed7b31c140200385)</sub>
-- [`WhiteCloudRealty`](https://github.com/BaconKage/WhiteCloudRealty) &nbsp;Add photos for the remaining 25 projects <sub>[20 Nov](https://github.com/BaconKage/WhiteCloudRealty/commit/1ef02331cdd5a422493bf42438ab8cb8b7740942)</sub>
 
-<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 14 Dec 2026, 19:09 UTC</sub>
+<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 15 Dec 2026, 23:01 UTC</sub>
 <!-- live:end -->
 
 ## Research
