@@ -72,17 +72,17 @@ Competition redesign of RV University's placement site: a draggable recruiter wa
 ## Live
 
 <!-- live:start -->
-**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **53,751** engagement snapshots of **4,365** YouTube videos across 2,204 collection cycles, 294 still being tracked. Last cycle 46 min ago when this was built.
+**[Content Death Clock](https://github.com/BaconKage/content-death-clock) collector** &nbsp;·&nbsp; running unattended on GitHub Actions since 30 Aug: **54,060** engagement snapshots of **4,400** YouTube videos across 2,208 collection cycles, 311 still being tracked. Last cycle 5 h ago when this was built.
 
 **Latest commits**
 
+- [`CityScape_updated`](https://github.com/BaconKage/CityScape_updated) &nbsp;Mark Wilderwood as Sold Out and add Anandavana villa tagline <sub>[17 Dec](https://github.com/BaconKage/CityScape_updated/commit/08744e697b3fb6b79847b2bc4eea47abd8763943)</sub>
 - [`WhiteCloudRealty`](https://github.com/BaconKage/WhiteCloudRealty) &nbsp;Apply client answers: Sobha One World, Kessaku price, indicative rates and RERA applied, new Goyal image <sub>[16 Dec](https://github.com/BaconKage/WhiteCloudRealty/commit/d79bc3fd2ac9c1564597515a1691bb44a975c892)</sub>
-- [`CityScape_updated`](https://github.com/BaconKage/CityScape_updated) &nbsp;Add Anandavana Farm Villa by JC Estate as ongoing project <sub>[15 Dec](https://github.com/BaconKage/CityScape_updated/commit/6690728a63926dc1690b7a6a39b617bbda39c5ed)</sub>
 - [`nexstep_Landing`](https://github.com/BaconKage/nexstep_Landing) &nbsp;Add NexStep landing page <sub>[02 Dec](https://github.com/BaconKage/nexstep_Landing/commit/b1ed40c032ce827c5e6d8bbcd72510686f03010d)</sub>
 - [`firstdropai0-code/HealthCareSim`](https://github.com/firstdropai0-code/HealthCareSim) &nbsp;Let an English case be played in spoken Hindi <sub>[28 Nov](https://github.com/firstdropai0-code/HealthCareSim/commit/271d1e91d183edb4aab896be7d6643121d080a20)</sub>
 - [`Cars`](https://github.com/BaconKage/Cars) &nbsp;Driving game: five cars, raycast physics, garage, HUD and engine sound <sub>[27 Nov](https://github.com/BaconKage/Cars/commit/255122a54edd8ec901b3590f8cdbad410a7cb5b4)</sub>
 
-<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 17 Dec 2026, 09:46 UTC</sub>
+<sub>Rebuilt daily by [a GitHub Action](.github/workflows/profile.yml) · last run 18 Dec 2026, 09:32 UTC</sub>
 <!-- live:end -->
 
 ## Research
